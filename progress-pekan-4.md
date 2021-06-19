@@ -1,0 +1,1 @@
+mencoba install ulang angular karena ada data tidak dapat terbaca. dan masih mencari referensi memecahkan error.
